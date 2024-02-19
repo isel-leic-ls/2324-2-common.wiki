@@ -63,6 +63,6 @@ Weeks are considered to start on Monday and to end on Saturdays.
 - W14 - 20/5 - 25/5 - Remote
   - Phase 4.
 
-- W15/16 - 27/5 - 5/6
+- W15 - 27/5 - 5/6
   - Phase 4.
   - Phase 4 delivery.
