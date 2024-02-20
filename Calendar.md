@@ -66,3 +66,21 @@ Weeks are considered to start on Monday and to end on Saturdays.
 - W15 - 27/5 - 5/6
   - Phase 4.
   - Phase 4 delivery.
+
+| Week |   Dates   |  Phase  |        Themes              | Notes       |
+| ---: |   :---:   |  :---:  |        :----:              | :----       |
+| 1 | 19/2 .. 24/2 |         | *git* ; *gradle* ; Testing | Introdution |
+| 2 | 26/2 .. 2/3  |  [ 0 ]  |                            | Delivery 0  |
+| 3 | 4/3 .. 9/3   | [ 1 ..  | *HTTP* ; Serialization     |             | 
+| 4 | 11/3 .. 16/3 | .. 1 .. |                            | Remote      |
+| 5 | 18/3 .. 23/3 |   ..1 ] |                            | Delivery 1  |
+| 6 | 25/3 .. 30/3 | [ 2 ..  | *SPA* ; *DOM* ; Events     |             |
+| 7 | 1/4 .. 6/4   | .. 2 .. |                            | Remote      |
+| 8 | 8/4 .. 13/4  |  .. 2 ] |                            | Delivery 2  |
+| 9 | 15/4 .. 20/4 | Demo 2  |                            | Demonstrations |
+| 10 | 22/4 .. 27/4| [ 3 ..  |                            | Evaluations |
+| 11 | 29/4 .. 4/5 | .. 3 .. |                            | Remote      |
+| 12 | 6/5 .. 11/5 |  .. 3 ] |                            | Delivery 3  |
+| 13 | 13/5 .. 18/5| [ 4 ..  | Hosting with *Render*      |             |
+| 14 | 20/5 .. 25/5| .. 4 .. |                            | Remote      |
+| 15 | 27/5 .. 5/6 |  .. 4 ] |                            | Delivery 4  | 
