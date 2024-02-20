@@ -11,62 +11,6 @@ Weeks are considered to start on Monday and to end on Saturdays.
 
 ## Weekly calendar
 
-- W1 - 19/2  - 24/2
-  - Course introduction.
-  - Version control systems and git. 
-  - Build automation and _gradle_. Testing and _JUnit_.
-
-- W2 - 26/2 - 2/3
-  - Phase 0.
-  - Phase 0 delivery.
-
-- W3 - 4/3 - 9/3
-  - Phase 1.
-
-- W4 - 11/3 - 16/3 - Remote
-  - Phase 1.
-
-- W5 - 18/3 - 23/3
-  - Phase 1.
-  - Phase 1 delivery.
-
-- W6 - 25/3 - 30/3
-  - Introduction to Single Page Applications(SPA).
-  - DOM, events, etc.
-  - Phase 2.
-
-- W7 - 1/4 - 6/4 - Remote
-  - Phase 2. 
-
-- W8 - 8/4 - 13/4
-  - Phase 2.
-  - Phase 2 delivery.
-
-- W9 - 15/4 - 20/4 
-  - Project demonstrations
-
-- W10 - 22/4 - 27/4
-  - Phase 3 - Introduction
-  - Evaluations
-  
-- W11 - 29/4 - 4/5
-  - Phase 3 - Remote
-
-- W12 - 6/5 - 11/5
-  - Phase 3.
-  - Phase 3 delivery.
-
-- W13 - 13/5 - 18/5
-  - Using Render to host applications.
-  - Phase 4.
-
-- W14 - 20/5 - 25/5 - Remote
-  - Phase 4.
-
-- W15 - 27/5 - 5/6
-  - Phase 4.
-  - Phase 4 delivery.
-
 | Week |   Dates   |  Phase  |        Themes              | Notes       |
 | ---: |   :---:   |  :---:  |        :----:              | :----       |
 | 1 | 19/2 .. 24/2 |         | *git* ; *gradle* ; Testing | Introdution |
