@@ -8,7 +8,7 @@ Example:
 * g04 - saraiva22, Gongamax, daniel-m-carvalho
 * g05 - RicardoOliveira-5, ManuelSantos-17, goncalogpinto 
 * g06 - Vaasco, PedroDiz, JoaoPereiraISEL
-* g07 - 
+* g07 - Goncalo-Morais, andrecoelho03, Rafael49444
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
 * g09 - 
 * g10 - vascosta, 
