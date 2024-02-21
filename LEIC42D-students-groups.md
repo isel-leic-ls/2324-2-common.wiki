@@ -5,7 +5,7 @@ Example:
 * g01 - 
 * g02 - 
 * g03 - 
-* g04 - 
+* g04 - saraiva22, Gongamax, daniel-m-carvalho
 * g05 - RicardoOliveira-5, ManuelSantos-17, goncalogpinto 
 * g06 - 
 * g07 - 
