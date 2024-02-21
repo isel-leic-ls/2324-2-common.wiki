@@ -11,7 +11,7 @@ Example:
 * g07 - 
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
 * g09 - 
-* g10 - 
+* g10 - vascosta, 
 * g11 - 
 * g12 - 
 ---
