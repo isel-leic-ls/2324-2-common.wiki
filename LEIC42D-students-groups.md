@@ -7,7 +7,7 @@ Example:
 * g03 - 
 * g04 - saraiva22, Gongamax, daniel-m-carvalho
 * g05 - RicardoOliveira-5, ManuelSantos-17, goncalogpinto 
-* g06 - 
+* g06 - Vaasco, PedroDiz, JoaoPereiraISEL
 * g07 - 
 * g08 - 
 * g09 - 
