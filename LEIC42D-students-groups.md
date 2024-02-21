@@ -6,7 +6,7 @@ Example:
 * g02 - 
 * g03 - 
 * g04 - 
-* g05 - 
+* g05 - RicardoOliveira-5, ManuelSantos-17, goncalogpinto 
 * g06 - 
 * g07 - 
 * g08 - 
