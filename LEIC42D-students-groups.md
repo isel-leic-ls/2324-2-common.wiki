@@ -11,7 +11,7 @@ Example:
 * g07 - Goncalo-Morais, andrecoelho03, Rafael49444
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
 * g09 - 
-* g10 - vascosta, 
+* g10 - vascosta, DanielQCarvalho
 * g11 - 
 * g12 - 
 ---
