@@ -10,7 +10,7 @@ Example:
 * g06 - Vaasco, PedroDiz, JoaoPereiraISEL
 * g07 - Goncalo-Morais, andrecoelho03, Rafael49444
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
-* g09 - 
+* g09 - crpereir, JohnnyR2003 
 * g10 - vascosta, DanielQCarvalho
 * g11 - 
 * g12 - 
