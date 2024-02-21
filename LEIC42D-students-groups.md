@@ -9,7 +9,7 @@ Example:
 * g05 - RicardoOliveira-5, ManuelSantos-17, goncalogpinto 
 * g06 - Vaasco, PedroDiz, JoaoPereiraISEL
 * g07 - 
-* g08 - 
+* g08 - Brgm37, GuilhermeBelo2904, Thuzys
 * g09 - 
 * g10 - 
 * g11 - 
