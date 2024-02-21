@@ -13,5 +13,5 @@ Example:
 * g09 - crpereir, JohnnyR2003 
 * g10 - vascosta, DanielQCarvalho
 * g11 - NunoNevesEF, Isel-A48278
-* g12 - GuilhermeCosta3
+* g12 - GuilhermeCosta3, BraulioSilv4
 ---
