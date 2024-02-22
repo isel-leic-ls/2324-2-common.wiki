@@ -7,7 +7,7 @@ Example:
 * g03 - 
 * g04 - 
 * g05 - 
-* g06 - 
+* g06 - Omega-PT, JustaRubi
 * g07 - barrisco, tiagocanilhas
 * g08 - 
 * g09 - 
