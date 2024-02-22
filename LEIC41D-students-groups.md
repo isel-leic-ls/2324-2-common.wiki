@@ -11,7 +11,7 @@ Example:
 * g07 - barrisco, tiagocanilhas
 * g08 - 
 * g09 - 
-* g10 - 
+* g10 - MarioRj16, Rxfa
 * g11 - 
 * g12 - 
 ---
