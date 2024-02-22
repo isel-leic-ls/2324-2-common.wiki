@@ -15,4 +15,5 @@ Example:
 * g12 - GuilhermeCosta3, BraulioSilv4
 * g13 - NunoAguiar07, felipealvarez7600, Tomas49427
 * g14 - PedroQuintelaRaposo,AnaAlves03
+* g15 - HarvyDev, CardosoDev04
 ---
