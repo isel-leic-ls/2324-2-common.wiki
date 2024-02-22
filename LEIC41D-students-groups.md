@@ -10,7 +10,7 @@ Example:
 * g06 - Omega-PT, JustaRubi
 * g07 - barrisco, tiagocanilhas
 * g08 - 
-* g09 - tiago15ts, PedroM02
+* g09 - tiago15ts, PedroM02, JN24567
 * g10 - MarioRj16, Rxfa
 * g11 - 
 * g12 - 
