@@ -11,7 +11,7 @@ Example:
 * g07 - barrisco, tiagocanilhas
 * g08 - GoncaloRibeiro6533, RicardoCristino 
 * g09 - tiago15ts, PedroM02, JN24567
-* g10 - MarioRj16, Rxfa
+* g10 - MarioRj16, Rxfa, rodrigombmeneses17
 * g11 - RubenLouro , 48318-LuisReis, joaorvm
 * g12 - Hugo-Camposana , 
 ---
