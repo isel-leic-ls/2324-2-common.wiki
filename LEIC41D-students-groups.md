@@ -6,7 +6,7 @@ Example:
 * g02 - BrunoRapos0, FebioSilva, TiagoAlcobia4
 * g03 - ang3lo-azevedo, Antonio50539
 * g04 - diogoroosa, TomasSalvador
-* g05 - FranciscoEncarnacao, migueltavar3s
+* g05 - FranciscoEncarnacao, migueltavar3s, DiogoRSD
 * g06 - Omega-PT, JustaRubi
 * g07 - barrisco, tiagocanilhas
 * g08 - GoncaloRibeiro6533, RicardoCristino 
