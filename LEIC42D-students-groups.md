@@ -1,7 +1,7 @@
 Edit an entry with the GitHub identifiers for your group, separated by commas.
 Example: 
 * g00 - identifier1, identifier2, identifier3
-* g01 - BernardoPe, Initdd
+* g01 -
 * g02 - SergioSB5, GoncaloOliveira22, goncaloa49417
 * g03 - nuno49442, David-237-9, saidruben
 * g04 - saraiva22, Gongamax, daniel-m-carvalho
@@ -9,7 +9,7 @@ Example:
 * g06 - Vaasco, PedroDiz, JoaoPereiraISEL
 * g07 - Goncalo-Morais, andrecoelho03, Rafael49444
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
-* g09 - 
+* g09 - BernardoPe, Initdd
 * g10 - vascosta, DanielQCarvalho, carolinatvs
 * g11 - NunoNevesEF, Isel-A48278
 * g12 - GuilhermeCosta3, BraulioSilv4, JohnnyR2003 
