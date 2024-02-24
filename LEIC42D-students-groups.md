@@ -16,5 +16,5 @@ Example:
 * g13 - NunoAguiar07, felipealvarez7600, Tomas49427
 * g14 - PedroQuintelaRaposo,AnaAlves03,tp323
 * g15 - HarvyDev, CardosoDev04
-* g15 - adriano9358, lazzXL
+* g15 - adriano9358, lazzXL, bernardoascensao
 ---
