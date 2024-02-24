@@ -9,10 +9,10 @@ Example:
 * g06 - Vaasco, PedroDiz, JoaoPereiraISEL
 * g07 - Goncalo-Morais, andrecoelho03, Rafael49444
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
-* g09 - JohnnyR2003 
+* g09 - 
 * g10 - vascosta, DanielQCarvalho, carolinatvs
 * g11 - NunoNevesEF, Isel-A48278
-* g12 - GuilhermeCosta3, BraulioSilv4
+* g12 - GuilhermeCosta3, BraulioSilv4, JohnnyR2003 
 * g13 - NunoAguiar07, felipealvarez7600, Tomas49427
 * g14 - PedroQuintelaRaposo,AnaAlves03,tp323
 * g15 - HarvyDev, CardosoDev04, crpereir
