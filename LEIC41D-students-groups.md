@@ -8,7 +8,7 @@ Example:
 * g04 - diogoroosa, TomasSalvador
 * g05 - FranciscoEncarnacao, migueltavar3s, DiogoRSD
 * g06 - Omega-PT, JustaRubi
-* g07 - barrisco, tiagocanilhas
+* g07 - barrisco, tiagocanilhas, Joao-Lopes17
 * g08 - GoncaloRibeiro6533, RicardoCristino 
 * g09 - tiago15ts, PedroM02, JN24567
 * g10 - MarioRj16, Rxfa, rodrigombmeneses17
