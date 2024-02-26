@@ -109,7 +109,9 @@ The backend must be developed with Kotlin technology. To handle/receive HTTP req
 The data that are specific to the application, which can be created, altered and deleted must be **stored in a Postgres database**. Tests run using data stored in memory, not the database.
 The following non-functional requirements will be highly valued.
 * Readability.
-* Testability is **mandatory**, including on machines not belonging to the development team.
+* Testability, including on machines not belonging to the development team.
+
+**NOTE**:Tests are mandatory
 
 
 ## Guidelines about design and implementation ##
