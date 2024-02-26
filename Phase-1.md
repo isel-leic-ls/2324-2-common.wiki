@@ -11,10 +11,10 @@ Its development is divided into 4 phases, with incremental requirements publishe
 ## Domain
 
 
-* A _player_ is characterized by  a unique number, a name and an unique email.
+* A _player_ is characterized by  a unique number, a name and a unique email.
 
 
-* A _game_ is characterized by, a unique number, a unique name and a set of genres (e.g. RPG, Adventure, Shooter, Turn-Based, Action)
+* A _game_ is characterized by, a unique number, a unique name and a set of genres (e.g., RPG, Adventure, Shooter, Turn-Based, Action)
 
 
 * A _session_ is characterized by a unique number, the number of players, the session date, the game and the associated players.
@@ -33,7 +33,7 @@ Development of the backend service. The service must expose an HTTP API to front
 #### Player Management
 
 
-* Create a new player, given the following parameters
+* Create a new player, given the following parameters:
   * `name` - the player's name
   * `email` - the player's unique email.
 Returns the player's token and the player’s identifier.
@@ -45,7 +45,7 @@ Returns the player's token and the player’s identifier.
 #### Game Management
 
 
-* Create a game, given the following parameters
+* Create a game, given the following parameters:
   * `name` - the game name
   * `developer` - the game developer
   * `genres` - the set of genres.
@@ -55,7 +55,7 @@ Returns the game identifier.
 * Get the details of the game.
 
 
-* Get a list with the games, given the following parameters
+* Get a list with the games, given the following parameters:
   * `genres` - the list of games of a given genre, or genres
   * `developer` - the list of games of the given developer
 
@@ -72,7 +72,7 @@ Returns the game identifier.
 Returns the session identifier.
 
 
-* Add a player to the session
+* Add a player to the session.
 
 
 * Get the detailed information of a session.
