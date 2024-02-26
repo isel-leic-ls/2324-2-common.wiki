@@ -36,7 +36,8 @@ Development of the backend service. The service must expose an HTTP API to front
 * Create a new player, given the following parameters:
   * `name` - the player's name
   * `email` - the player's unique email.
-Returns the player's token and the player’s identifier.
+
+  Returns the player's token and the player’s identifier.
 
 
 * Get the details of a player.
@@ -50,7 +51,7 @@ Returns the player's token and the player’s identifier.
   * `developer` - the game developer
   * `genres` - the set of genres.
 
-Returns the game identifier.
+  Returns the game identifier.
 
 
 * Get the details of the game.
@@ -71,7 +72,7 @@ Returns the game identifier.
   * `gid` - game identifier
   * `date` - session date
 
-Returns the session identifier.
+  Returns the session identifier.
 
 
 * Add a player to the session.
