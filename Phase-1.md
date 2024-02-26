@@ -88,12 +88,12 @@ Returns the session identifier.
 #### Paging
 
 
-All Web API GET operations that return a sequence should support paging, i.e., the ability to return a subsequence from the overall sequence. This paging is defined by two parameters:
+All Web API `GET` operations that return a sequence should support paging, i.e., the ability to return a subsequence from the overall sequence. This paging is defined by two parameters:
 
 
-limit - length of the subsequence to return.
-skip - start position of the subsequence to return.
-For example, the request GET /players?skip=6&limit=3 returns the users subsequence starting at the seventh user and ending on the ninth user.
+* `limit` - length of the subsequence to return.
+* `skip` - start position of the subsequence to return.
+For example, the request `GET /players?skip=6&limit=3` returns the users subsequence starting at the seventh user and ending on the ninth user.
 
 
 **NOTE**: For all operations that require authentication, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string (you can use UUID class from `java.util` package for ID generation). Students should decide which functionalities require authentication and authorization.
