@@ -111,7 +111,7 @@ The following non-functional requirements will be highly valued.
 * Readability.
 * Testability, including on machines not belonging to the development team.
 
-**NOTE**:Tests are mandatory
+**NOTE**: Tests are mandatory
 
 
 ## Guidelines about design and implementation ##
