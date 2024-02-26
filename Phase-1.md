@@ -49,6 +49,7 @@ Returns the player's token and the player’s identifier.
   * `name` - the game name
   * `developer` - the game developer
   * `genres` - the set of genres.
+
 Returns the game identifier.
 
 
@@ -69,6 +70,7 @@ Returns the game identifier.
   * `capacity` - the maximum number of players.
   * `gid` - game identifier
   * `date` - session date
+
 Returns the session identifier.
 
 
