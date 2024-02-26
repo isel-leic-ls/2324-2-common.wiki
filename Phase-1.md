@@ -1,4 +1,4 @@
-# Phase 1 Draft
+# Phase 1
 
 
 ## Goals ##
@@ -14,10 +14,10 @@ Its development is divided into 4 phases, with incremental requirements publishe
 * A _player_ is characterized by  a unique number, a name and an unique email.
 
 
-* A _game_ is characterized by, a unique number, a unique name and a set of genresa type (e.g. RPG, Adventure, Shooter , Turn-Based, Action)
+* A _game_ is characterized by, a unique number, a unique name and a set of genres (e.g. RPG, Adventure, Shooter, Turn-Based, Action)
 
 
-* A _session_ is characterized by a unique number, the number of players, the session datedate of the session, the game and the associated players.
+* A _session_ is characterized by a unique number, the number of players, the session date, the game and the associated players.
 
 
 
@@ -25,7 +25,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 ## Phase 1 requirements
 
 
-Development of the backend service., Thethe backend service must expose an HTTP API tofor frontend client applications., Tthe API should provide the following functionalities:
+Development of the backend service. The service must expose an HTTP API to frontend client applications. The API should provide the following functionalities:
 
 
 
@@ -34,8 +34,8 @@ Development of the backend service., Thethe backend service must expose an HTTP 
 
 
 * Create a new player, given the following parameters
-* `name` - the player's name
-* `email` - the player's unique email.
+  * `name` - the player's name
+  * `email` - the player's unique email.
 Returns the player's token and the player’s identifier.
 
 
@@ -46,9 +46,9 @@ Returns the player's token and the player’s identifier.
 
 
 * Create a game, given the following parameters
-* `name` - the game name
-* `developer` - the game developer
-* `genrestype` - the set of genresgame type.
+  * `name` - the game name
+  * `developer` - the game developer
+  * `genres` - the set of genres.
 Returns the game identifier.
 
 
@@ -56,8 +56,8 @@ Returns the game identifier.
 
 
 * Get a list with the games, given the following parameters
-* `genrestype` - the list of games of a given genre, or genres
-* `developer...` - the list of games of the given developer
+  * `genres` - the list of games of a given genre, or genres
+  * `developer` - the list of games of the given developer
 
 
 
@@ -66,9 +66,9 @@ Returns the game identifier.
 
 
 * Creates a new session, given the following parameters
-* `capacitysize` - the maximum number of players.
-* `gid` - game identifier
-* `date` - session date
+  * `capacity` - the maximum number of players.
+  * `gid` - game identifier
+  * `date` - session date
 Returns the session identifier.
 
 
@@ -79,10 +79,10 @@ Returns the session identifier.
 
 
 * Get a list with the sessions, given the following parameters
-* `gid` - game identifier
-* `date` - session date (optional)
-* `state` - open or close (optional)
-* `pid` - player identifier (optional)
+  * `gid` - game identifier
+  * `date` - session date (optional)
+  * `state` - open or close (optional)
+  * `pid` - player identifier (optional)
 
 
 #### Paging
@@ -149,6 +149,7 @@ During the development of this phase other files can (and should) be created, in
 
 
 The project must be delivered until March 24 (end of week 5), via the creation of a 0.1.0 tag on the GitHub repository.
+
 
 
 
