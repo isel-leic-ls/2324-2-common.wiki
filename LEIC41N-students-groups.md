@@ -1,9 +1,8 @@
 Edit an entry with the GitHub identifiers for your group, separated by commas.
 Example: 
 
-* g00 - DiogoCostaNascimento, Hugoreal2
 * g01 - margaridatoureiro, noemixfer, rf-almeida
-* g02 - 
+* g02 - DiogoCostaNascimento, Hugoreal2
 * g03 - 
 * g04 - 
 * g05 - 
