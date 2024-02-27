@@ -6,7 +6,7 @@ Example:
 * g03 - RDengue, JCerqueira98, sergiocapela
 * g04 - samot2769, PedroSilva76, danijpc
 * g05 - RNTenant, Pedvaz2012,eduardoisel
-* g06 - 
+* g06 - 46021-CassianoLima, 47279FranciscoSabino
 * g07 - 
 * g08 - 
 * g09 - 
