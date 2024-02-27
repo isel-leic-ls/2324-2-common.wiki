@@ -14,7 +14,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 * A _player_ is characterized by  a unique number, a name and a unique email.
 
 
-* A _game_ is characterized by, a unique number, a unique name and a set of genres (e.g., RPG, Adventure, Shooter, Turn-Based, Action)
+* A _game_ is characterized by, a unique number, a unique name, the developer and a set of genres (e.g., RPG, Adventure, Shooter, Turn-Based, Action)
 
 
 * A _session_ is characterized by a unique number, the number of players, the session date, the game and the associated players.
