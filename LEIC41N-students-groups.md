@@ -3,7 +3,7 @@ Example:
 
 * g01 - margaridatoureiro, noemixfer, rf-almeida
 * g02 - DiogoCostaNascimento, Hugoreal2, Udemos
-* g03 - RDengue, JCerqueira98
+* g03 - RDengue, JCerqueira98, sergiocapela
 * g04 - samot2769, PedroSilva76, danijpc
 * g05 - RNTenant, Pedvaz2012,eduardoisel
 * g06 - 
