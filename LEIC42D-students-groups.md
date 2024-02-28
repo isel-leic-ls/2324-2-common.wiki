@@ -11,10 +11,9 @@ Example:
 * g08 - Brgm37, GuilhermeBelo2904, Thuzys
 * g09 - BernardoPe, Initdd, diogoguerra49149
 * g10 - vascosta, DanielQCarvalho, carolinatvs
-* g11 - NunoNevesEF, Isel-A48278
+* g11 - NunoNevesEF, Isel-A48278 , Hugo-Camposana
 * g12 - GuilhermeCosta3, BraulioSilv4, JohnnyR2003 
 * g13 - NunoAguiar07, felipealvarez7600, Tomas49427
 * g14 - PedroQuintelaRaposo,AnaAlves03,tp323
 * g15 - HarvyDev, CardosoDev04, crpereir
-* g16 - Hugo-Camposana ,
 ---
