@@ -13,5 +13,5 @@ Example:
 * g09 - tiago15ts, PedroM02, JN24567
 * g10 - MarioRj16, Rxfa, rodrigombmeneses17
 * g11 - RubenLouro , 48318-LuisReis, joaorvm
-* g12 - BeatrizFilipe49751, Dimas48263
+* g12 - BeatrizFilipe49751, Dimas48263, A49988
 ---
