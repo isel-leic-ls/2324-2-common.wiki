@@ -9,7 +9,7 @@ Example:
 * g05 - FranciscoEncarnacao, migueltavar3s, DiogoRSD
 * g06 - Omega-PT, JustaRubi
 * g07 - barrisco, tiagocanilhas, Joao-Lopes17
-* g08 - GoncaloRibeiro6533, RicardoCristino 
+* g08 - GoncaloRibeiro6533, RicardoCristino, KevinMR1
 * g09 - tiago15ts, PedroM02, JN24567
 * g10 - MarioRj16, Rxfa, rodrigombmeneses17
 * g11 - RubenLouro , 48318-LuisReis, joaorvm
