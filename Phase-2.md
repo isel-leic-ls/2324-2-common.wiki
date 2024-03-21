@@ -12,10 +12,10 @@ This document describes the requirements for the second phase of the Software La
 * Delete a session
 
 * Update a session
-  * number of players
-  * date  
+  * `capacity` - the maximum number of players.
+  * `date` - session date  
 
-* Remove player from session
+* Remove a player from a session
 
 ### Single Page Application
 
