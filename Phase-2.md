@@ -12,6 +12,10 @@ This document describes the requirements for the second phase of the Software La
 * Delete a session
 
 * Update a session
+  * number of players
+  * date  
+
+* Remove player from session
 
 ### Single Page Application
 
@@ -31,7 +35,7 @@ Create HTML views that contain links to ensure the navigability defined in the f
 
 (Click [here](https://docs.google.com/drawings/d/e/2PACX-1vSqsa-H1aoJw56DEXgx2pdii5jhzIS2fZayE7Kgq1jQwOBkjI06uXaeexSvTFDnw-7v2BBCsLS1292-/pub?w=1616&h=781) for a bigger picture)
 
-
+**Note** - In this phase assume one player .......
 
 ## Report ##
 
