@@ -35,7 +35,7 @@ Create HTML views that contain links to ensure the navigability defined in the f
 
 (Click [here](https://docs.google.com/drawings/d/e/2PACX-1vSqsa-H1aoJw56DEXgx2pdii5jhzIS2fZayE7Kgq1jQwOBkjI06uXaeexSvTFDnw-7v2BBCsLS1292-/pub?w=1616&h=781) for a bigger picture)
 
-**Note** - In this phase assume one player .......
+**Note** - In this phase assume that the player information is already known (e.g. token and player name)
 
 ## Report ##
 
