@@ -8,7 +8,7 @@ Example:
 * g05 - RNTenant, Pedvaz2012,eduardoisel
 * g06 - 46021-CassianoLima, 47279FranciscoSabino
 * g07 - cruzsdiogo, JPNeves99
-* g08 - 
+* g08 - andrefilthy, hugosm28 
 * g09 - 
 * g10 - 
 * g11 - 
