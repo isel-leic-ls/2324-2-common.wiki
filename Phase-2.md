@@ -22,10 +22,10 @@ This document describes the requirements for the second phase of the Software La
 The main requirement for the second phase is the delivery of a [Single Page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA) to provide a Web User Interface to the `GET` operations developed in the first phase.
 
 In this repository there are two examples of simple Single Page Applications:
-1. [A simple one](https://github.com/isel-leic-ls/2223-2-common/tree/main/static-content/spasimple)
-2. [One more complete using a router](https://github.com/isel-leic-ls/2223-2-common/tree/main/static-content/sparouter)
+1. [A simple one](https://github.com/isel-leic-ls/2324-2-common/tree/main/initial_demos_project/static-content/spasimple)
+2. [One more complete using a router](https://github.com/isel-leic-ls/2324-2-common/tree/main/initial_demos_project/static-content/sparouter)
 
-To see these two examples working, you must launch the HTTPServer application on `file pt.isel.ls.http.HttpServer.kt` and go to the following URI on your web browser: `http://localhost:8080/`
+To see these two examples working, you must launch the HTTPServer application on `file pt.isel.ls.http.HttpServer.kt` and go to the following URI on your web browser: `http://localhost:9000/`
 
 Note that the routes in `file pt.isel.ls.http.HttpServer.kt` have been updated.
 
