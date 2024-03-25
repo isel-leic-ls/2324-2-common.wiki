@@ -1,5 +1,3 @@
-Phase 2 - Draft
-
 ## Introduction ##
 
 This document describes the requirements for the second phase of the Software Laboratory project.
