@@ -14,7 +14,7 @@ must complete the following steps:
    1. Create two players
    2. Try to create another player with the same email of the first 
    3. List all games of genre RPG
-   4. Create two games one with genre RPG and the other with RPG and Action
+   4. Create two games one with genre RPG and another with RPG and Action
    5. List all games of genre RPG
    6. Create a session with an invalid date   
    7. Create three sessions for the same game
