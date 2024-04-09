@@ -6,11 +6,9 @@ This document describes the requirements for the third phase of the Software Lab
 
 ## Requirements ##
 
-### Operations ###
- 
-* Update list sessions operation:
-  * `gid` - game identifier (optional)
-  * `name` - game name (optional), it should support partial names (e.g FIF or FIFA)
+### Additional Operations ###
+
+* Add an operation to search games by name. It should support partial names (e.g FIF or FIFA) 
 
 ### Single Page Application
 
