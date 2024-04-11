@@ -10,7 +10,7 @@ This document describes the requirements for the third phase of the Software Lab
 
 * Update the create player operation, to receive a unique username.
 * Add an operation to search games by name. It should support partial names (e.g FIF or FIFA)
-* Add an operation to search player by username. It should support partial names (e.g joa or fil)
+* Add an operation to search players by username. It should support partial names (e.g joa or fil)
 
 ### Single Page Application
 
