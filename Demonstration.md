@@ -1,4 +1,4 @@
-# Demonstration Guide Draft #
+# Demonstration #
 
 ## Steps to reproduce in the phase 2 demonstration
 
