@@ -18,7 +18,7 @@ When using the web application, in no situation the (human) user will have to kn
 
 **Resource creation, update and delete**
 
-Add the necessary views to create a game, and an session. Also support delete, update of a session, and remove a player from a session. 
+Add the necessary views to create a game and a session. Also add support for delete and update of a given session. Finally, add support for addition and removal of a player from a session. 
 
 ### Refactoring code
 
