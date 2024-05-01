@@ -1,7 +1,7 @@
 Informations
 
 ---
-[Variantes da turma 41D](Variantes-41D)
+[Variantes da turma 41D](Variantes-da-turma-41D)
 
 [Calendar](calendar)
 
