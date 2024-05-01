@@ -35,7 +35,7 @@
 50553 | Bruno dos Santos Raposo | 3
 50561 | Mário Rijo Antunes Carvalho | 3
 50565 | Ângelo Filipe Maia Azevedo | 2
-52174 | Zuzanna Augustyniak | 3
+52174 | Zuzanna Augustyniak | E
 
 <!--EndFragment-->
 </body>
