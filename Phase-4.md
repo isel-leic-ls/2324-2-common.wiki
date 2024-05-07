@@ -37,7 +37,7 @@ Host the application on the [Render](https://render.com).
 
 5. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
-6. Add the `Dockerfile` to the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2324-2-common/blob/main/Dockerfile).
+6. Add the `Dockerfile` to the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2324-2-common/blob/main/initial_demos_project/Dockerfile).
 
 7. On the command line, do `docker login`.
 
