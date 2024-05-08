@@ -14,7 +14,7 @@ This document describes the requirements for the fourth and final phase of the S
 
 ### Single Page Application
 
-* Produce views to create a new user (Sign In) and to obtain the user's token (Login). 
+* Produce views to create a new user (Sign Up) and to obtain the user's token (Login). 
 * The received token should be stored until the user closes the browser window/tab or explicitly executes logout. 
 
 ### Hosting on Render
