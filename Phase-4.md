@@ -58,7 +58,7 @@ Note: The service port must be obtained from the environment variable `PORT`.
 
 To launch application in developer machine:
 
-*  `docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URL="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>" <username docker>/img-ls-2324-2-<turma>-g<número-do-grupo>`
+*  `docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URL="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>" <docker-username>/img-ls-2324-2-<turma>-g<número-do-grupo>`
 
 
 ### Refactoring code
