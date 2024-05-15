@@ -73,4 +73,4 @@ The sections developed in the previous phases can be improved or changed.
 
 ### Delivery
 
-The completed project must be delivery until June 5 (end of week 15), via the creation of a `1.0.0` tag on the GitHub repository. 
+The completed project must be delivered until June 5 (end of week 15), via the creation of a `1.0.0` tag on the GitHub repository. 
