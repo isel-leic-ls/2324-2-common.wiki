@@ -1,6 +1,6 @@
 # Final evaluation calendar ("discussões")
 
-#First Week
+## First Week
 
 ## Wednesday, 2024/06/12 - Presencial
 
@@ -12,6 +12,6 @@
 * 17:00-18:00 - Grupo 3 - LEIC42D
 
 
-#Second Week
+## Second Week
 
 ...
