@@ -2,7 +2,7 @@
 
 ## First Week
 
-## Wednesday, 2024/06/12 - Presencial
+## Wednesday, 2024/06/12 - Presencial - LS2
 
 * 10:00-11:00 - Grupo 1 - LEIC41D
 * 11:00-12:00 - Grupo 1 - LEIC42D
