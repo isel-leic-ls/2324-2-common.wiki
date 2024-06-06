@@ -9,7 +9,6 @@
 * 12:30-13:30 - Grupo 2 - LEIC41D
 * 14:30-15:30 - Grupo 2 - LEIC42D
 * 15:30-16:30 - Grupo 3 - LEIC41D
-* 17:00-18:00 - Grupo 3 - LEIC42D
 
 
 ## Second Week
