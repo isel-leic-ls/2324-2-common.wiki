@@ -31,6 +31,7 @@
 * 15:30-16:30 - Grupo 8 - LEIC42D*
 * 16:30-17:30 - Grupo 9 - LEIC41D
 * 18:30-19:30 - Grupo 3 - LEIC41N
+* 18:30-19:30 - Grupo 7 - LEIC41N
 
 
 
