@@ -1,6 +1,6 @@
 # Final evaluation calendar ("discussões")
 
-## First Week
+## Week 1
 
 ## Wednesday, 2024/06/12 - Presencial - Laboratório da aula
 
@@ -10,6 +10,7 @@
 * 14:30-15:30 - Grupo 2 - LEIC42D
 * 15:30-16:30 - Grupo 3 - LEIC41D
 
+## Week 2
 
 ## Tuesday, 2024/06/18 - Presencial - Laboratório da aula
 
@@ -34,7 +35,7 @@
 * 19:30-20:30 - Grupo 7 - LEIC41N
 
 
---- WEEK 3--- Draft
+## WEEK 3 Draft
 
 ## Tuesday, 2024/06/25 - Presencial - Laboratório da aula
 
