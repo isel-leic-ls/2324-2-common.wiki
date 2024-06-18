@@ -34,7 +34,7 @@
 * 18:30-19:30 - Grupo 3 - LEIC41N
 * 19:30-20:30 - Grupo 7 - LEIC41N
 
-## WEEK 3 Draft
+## Week 3 
 
 ## Tuesday, 2024/06/25 - Presencial - Laboratório da aula
 
