@@ -40,7 +40,7 @@
 ## Tuesday, 2024/06/25 - Presencial - Laboratório da aula
 
 * 10:00-11:00 - Grupo 9 - LEIC42D
-* 11:00-12:00 - Grupo 10 - LEIC41D
+* 11:00-12:00 - Grupo 10 - LEIC41D**
 * 12:30-13:30 - Grupo 10 - LEIC42D
 * 14:30-15:30 - Grupo 11 - LEIC41D
 * 15:30-16:30 - Grupo 11 - LEIC42D
